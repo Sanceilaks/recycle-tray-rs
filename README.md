@@ -1,4 +1,6 @@
-# Recycle Tray
+<p align="center">
+  <img src="docs/logo.svg" width="620" alt="Recycle Tray">
+</p>
 
 **The Windows Recycle Bin, right in your system tray.**
 
