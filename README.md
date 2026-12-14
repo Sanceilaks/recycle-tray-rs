@@ -1,12 +1,24 @@
 <p align="center">
-  <img src="docs/logo.svg" width="620" alt="Recycle Tray">
+  <img src="docs/logo.svg" width="392" alt="Recycle Tray">
 </p>
 
-**The Windows Recycle Bin, right in your system tray.**
+<p align="center">
+  <strong>The Windows Recycle Bin, right in your system tray.</strong>
+</p>
 
-[![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/) [![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square)](https://www.microsoft.com/windows/) [![Latest release](https://img.shields.io/github/v/release/Sanceilaks/recycle-tray-rs?style=flat-square)](https://github.com/Sanceilaks/recycle-tray-rs/releases/latest) [![Made in Russia](https://raw.githubusercontent.com/Sanceilaks/made-in-russia-badge/main/badges/signal.svg)](https://github.com/Sanceilaks/made-in-russia-badge)
+<p align="center">
+  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-000000?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust" height="20"></a>
+  <a href="https://www.microsoft.com/windows/"><img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square" alt="Windows" height="20"></a>
+  <a href="https://github.com/Sanceilaks/recycle-tray-rs/releases/latest"><img src="https://img.shields.io/github/v/release/Sanceilaks/recycle-tray-rs?style=flat-square" alt="Latest release" height="20"></a>
+  <a href="https://github.com/Sanceilaks/made-in-russia-badge"><img src="https://raw.githubusercontent.com/Sanceilaks/made-in-russia-badge/main/badges/signal.svg" alt="Made in Russia" height="20"></a>
+</p>
 
-[Download](#download) · [Usage](#usage) · [Start with Windows](#start-with-windows) · [Build from source](#build-from-source)
+<p align="center">
+  <a href="#download">Download</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#start-with-windows">Start with Windows</a> ·
+  <a href="#build-from-source">Build from source</a>
+</p>
 
 A small Rust reimplementation of [recycle-tray](https://github.com/isc30/recycle-tray). Keep the Recycle Bin accessible without keeping an icon on your desktop.
 
