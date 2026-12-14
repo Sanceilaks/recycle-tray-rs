@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/logo.svg" width="392" alt="Recycle Tray">
+  <img src="docs/logo-centered.svg" width="392" alt="Recycle Tray">
 </p>
 
 <p align="center">
